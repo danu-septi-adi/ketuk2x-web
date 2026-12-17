@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ketuk2x — Aplikasi Ketuk 2x Nyalakan &amp; Matikan Layar Android (36 KB)</title>
+  <meta name="description" content="Ketuk2x adalah aplikasi Android ultra-ringan (36,4 KB) untuk ketuk cepat 2x menyalakan layar, mematikan layar, dan sakelar volume tanpa tombol power. Aman dipakai bersama aplikasi mobile banking, bebas iklan, tanpa root.">
+  <meta name="keywords" content="aplikasi ketuk 2 kali nyalakan layar, double tap to wake android, ketuk2x apk, matikan layar tanpa tombol power, aplikasi ramah mobile banking, double tap screen on off">
+  <meta name="author" content="shortdroid">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#060913">
+
+  <!-- Geo & Language Targeting -->
+  <meta name="geo.region" content="ID">
+  <meta name="geo.placename" content="Indonesia">
+  <meta name="language" content="Indonesian">
+  <link rel="canonical" href="https://ketuk2x.is-fast.my.id/">
+  <link rel="alternate" hreflang="id" href="https://ketuk2x.is-fast.my.id/">
+  <link rel="alternate" hreflang="x-default" href="https://ketuk2x.is-fast.my.id/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ketuk2x">
+  <meta property="og:title" content="Ketuk2x — Ketuk 2x Nyalakan &amp; Matikan Layar Android (Cuma 36 KB)">
+  <meta property="og:description" content="Solusi untuk HP Android tanpa fitur ketuk 2x bawaan. Nyalakan layar dengan Sensor Ketuk 200Hz atau Layar Hitam AMOLED, matikan layar &amp; atur volume tanpa tombol fisik. 100% ramah aplikasi bank.">
+  <meta property="og:url" content="https://ketuk2x.is-fast.my.id/">
+  <meta property="og:image" content="https://ketuk2x.is-fast.my.id/og-image.avif">
+  <meta property="og:image:type" content="image/avif">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ketuk2x — Aplikasi Android 36 KB untuk ketuk 2x nyalakan dan matikan layar">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ketuk2x — Ketuk 2x Nyalakan &amp; Matikan Layar Android (36 KB)">
+  <meta name="twitter:description" content="Cuma 36,4 KB, bebas iklan, aman dengan BCA/Livin'/BRImo. Ketuk 2x nyalakan layar, matikan layar, dan panel volume.">
+  <meta name="twitter:image" content="https://ketuk2x.is-fast.my.id/og-image.avif">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Structured Data (SEO + GEO / AI Search) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ketuk2x",
+        "alternateName": "shortdroid Ketuk2x",
+        "operatingSystem": "Android 7.0 - Android 15",
+        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": "0.0.4",
+        "fileSize": "36.4 KB",
+        "inLanguage": ["id", "en"],
+        "isAccessibleForFree": true,
+        "downloadUrl": "https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk",
+        "installUrl": "https://github.com/examinis-heaven/shortdroid/releases/tag/v0.0.4",
+        "url": "https://ketuk2x.is-fast.my.id/",
+        "image": "https://ketuk2x.is-fast.my.id/og-image.avif",
+        "description": "Aplikasi Android ultra-ringan (36,4 KB) tanpa iklan untuk menyalakan layar, mematikan layar, dan memunculkan sakelar volume dengan ketuk cepat 2x. Mendukung Mode Mengambang ramah mobile banking tanpa AccessibilityService maupun Mode Aksesibilitas.",
+        "featureList": [
+          "Ketuk 2x nyalakan layar lewat sensor akselerometer 200Hz dan proteksi saku proximity",
+          "Mode Layar Hitam AMOLED untuk sentuhan kapasitif asli",
+          "Mode Mengambang bebas AccessibilityService agar aman dipakai bersama aplikasi mobile banking",
+          "Mode Aksesibilitas untuk mendukung sidik jari dan kontrol penuh di layar kunci",
+          "2 Gaya Tombol: Area Tepi ketuk 2x dan Tombol Khusus melayang yang bisa digeser",
+          "Ketuk 2x sakelar volume tanpa menekan tombol fisik",
+          "Deteksi bahasa sistem otomatis (Indonesia dan Inggris) dan pembaruan otomatis GitHub Releases"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IDR"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "shortdroid",
+          "url": "https://github.com/examinis-heaven/shortdroid"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Demo Langsung Ketuk2x v0.0.4 di HP Android",
+        "description": "Demonstrasi nyata fitur Ketuk2x via ADB pada perangkat Android: pergantian Mode Mengambang ramah bank, Area Tepi, Tombol Melayang, Sakelar Volume, dan Layar Hitam AMOLED.",
+        "thumbnailUrl": "https://ketuk2x.is-fast.my.id/og-image.avif",
+        "contentUrl": "https://ketuk2x.is-fast.my.id/videos/ui-tour.mp4",
+        "uploadDate": "2026-12-18T00:00:00+07:00",
+        "duration": "PT15S",
+        "inLanguage": "id"
+      },
+      {
+        "@type": "HowTo",
+        "name": "Cara Memasang dan Mengaktifkan Ketuk2x di HP Android",
+        "description": "Langkah cepat memasang Ketuk2x (36,4 KB) tanpa root dan tanpa konflik aplikasi bank.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Unduh dan Install APK Ketuk2x",
+            "text": "Unduh file Ketuk2x-v0.0.4.apk berukuran 36,4 KB dari halaman rilis resmi lalu pasang di HP Android 7.0 hingga 15."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Pilih Mode Izin Mengambang atau Aksesibilitas",
+            "text": "Pilih Mode Mengambang (Ramah Bank) agar bebas peringatan aplikasi banking, atau Mode Aksesibilitas jika mengutamakan buka kunci sidik jari langsung."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Pilih Gaya Tombol dan Mode Nyalakan Layar",
+            "text": "Gunakan Area Tepi (Kiri/Kanan) atau Tombol Khusus melayang, lalu aktifkan Sensor Ketuk 200Hz atau Layar Hitam AMOLED."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kenapa HP tanpa fitur bawaan biasanya tidak bisa ketuk 2x untuk menyalakan layar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Saat layar mati total tanpa dukungan firmware atau kernel bawaan pabrik, sistem Android memutus daya ke panel sentuh (touchscreen). Ketuk2x mengatasi hal ini dengan dua solusi: Sensor Ketuk 200Hz berbasis akselerometer yang mendeteksi ketukan fisik pada kaca HP lalu membangunkan layar lewat API turnScreenOn resmi, serta Mode Layar Hitam AMOLED yang menjaga panel sentuh tetap aktif."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah Ketuk2x aman dipakai bersamaan dengan aplikasi mobile banking (BCA, Livin', BRImo, SeaBank)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya. Pada Mode Mengambang (default), Ketuk2x bekerja 100% tanpa AccessibilityService sehingga aplikasi mobile banking tidak mendeteksi layanan aksesibilitas aktif dan tidak meminta Anda mematikan aplikasi saat bertransaksi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah Sensor Ketuk 200Hz membuat baterai cepat habis atau menyala sendiri di saku?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak. Sensor akselerometer otomatis berhenti total saat layar menyala dan telah dibuka kuncinya. Saat layar mati, sensor proximity menjalankan Proteksi Saku untuk mencegah layar menyala ketika HP berada di dalam saku atau tas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apa perbedaan Mode Mengambang dan Mode Aksesibilitas di Ketuk2x?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mode Mengambang ramah aplikasi bank dan bebas blokir Setelan Dibatasi di Android 13-15, namun penguncian via Device Admin di beberapa HP meminta PIN atau pola saat dibuka. Mode Aksesibilitas menjaga buka kunci sidik jari tetap langsung bekerja dan menjaga tombol tetap tampil di layar kunci."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana cara uninstall Ketuk2x jika Mode Mengambang (Device Admin) aktif?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buka Pengaturan HP lalu ke Keamanan dan Admin Perangkat, nonaktifkan izin Admin Perangkat untuk Ketuk2x terlebih dahulu, lalu uninstall seperti aplikasi biasa."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Beranda",
+            "item": "https://ketuk2x.is-fast.my.id/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #060913;
+      --surface: #0c1324;
+      --surface-hi: #121c34;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-hi: rgba(56, 189, 248, 0.36);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --dim: #64748b;
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.13);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.13);
+      --amber: #fbbf24;
+      --radius: 20px;
+      --max: 1140px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      overflow-x: clip;
+      max-width: 100%;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .aurora {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(58% 42% at 16% 6%, rgba(56, 189, 248, 0.14), transparent 70%),
+        radial-gradient(48% 38% at 86% 16%, rgba(52, 211, 153, 0.10), transparent 70%),
+        radial-gradient(45% 40% at 50% 92%, rgba(56, 189, 248, 0.07), transparent 70%);
+    }
+
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    main, section { width: 100%; max-width: 100%; overflow-x: clip; }
+    .hero > *, .bento > *, .sandbox > *, .steps-grid > *, .tables-stack > * { min-width: 0; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Navbar */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(6, 9, 19, 0.80);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; flex-shrink: 0;
+    }
+    .brand-icon {
+      width: 34px; height: 34px; border-radius: 10px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #0f2544, #0c172b);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 26px;
+      font-size: 0.9rem; color: var(--muted); font-weight: 500;
+    }
+    .nav-links a { transition: color 0.18s ease; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text); font-weight: 700; font-size: 0.78rem;
+      padding: 8px 11px; border-radius: 10px; cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+    .lang-btn:hover { border-color: var(--border-hi); transform: translateY(-1px); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-weight: 700; font-size: 0.93rem; border-radius: 13px;
+      padding: 12px 20px; min-height: 46px; cursor: pointer; border: none;
+      white-space: nowrap;
+      transition: transform 0.18s ease, box-shadow 0.22s ease, background 0.2s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      color: #06101f;
+      box-shadow: 0 10px 28px rgba(56, 189, 248, 0.26);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(56, 189, 248, 0.40);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover {
+      border-color: var(--border-hi);
+      background: rgba(56, 189, 248, 0.08);
+      transform: translateY(-2px);
+    }
+    .btn-sm { padding: 8px 14px; min-height: 36px; font-size: 0.82rem; border-radius: 10px; }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 60px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px; align-items: center;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 7px 14px; border-radius: 999px; max-width: 100%;
+      background: var(--cyan-soft);
+      border: 1px solid rgba(56, 189, 248, 0.30);
+      color: #7dd3fc; font-size: 0.82rem; font-weight: 700;
+      margin-bottom: 18px; flex-wrap: wrap;
+    }
+    .pulse-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); flex-shrink: 0;
+      box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+      70% { box-shadow: 0 0 0 9px rgba(52, 211, 153, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+    h1 {
+      font-size: clamp(2.15rem, 4.1vw, 3.45rem);
+      line-height: 1.08; font-weight: 800; letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .grad {
+      background: linear-gradient(135deg, #38bdf8 0%, #34d399 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-desc {
+      font-size: 1.04rem; color: var(--muted); max-width: 560px; margin-bottom: 26px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .trust-strip { display: flex; flex-wrap: wrap; gap: 9px; }
+    .trust-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; color: #cbd5e1; font-weight: 600;
+      padding: 6px 12px; border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+    }
+    .trust-pill .chk { color: var(--emerald); }
+
+    /* Phone Demo Stage */
+    .demo-stage {
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .phone-wrap {
+      padding: 10px; border-radius: 38px;
+      background: linear-gradient(160deg, #27354f, #0b1120);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.65), 0 0 64px rgba(56, 189, 248, 0.16);
+      max-width: 274px; width: 100%;
+    }
+    .phone-screen {
+      overflow: hidden; border-radius: 28px;
+      background: #050811; aspect-ratio: 720 / 1640;
+    }
+    .phone-screen video {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .rec-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 12px; border-radius: 999px;
+      background: rgba(13, 20, 37, 0.9);
+      border: 1px solid var(--border);
+      font-size: 0.74rem; font-weight: 700; color: #cbd5e1;
+    }
+    .rec-badge i {
+      width: 7px; height: 7px; border-radius: 50%; background: #ef4444; display: inline-block;
+    }
+    .demo-tabs {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 7px;
+    }
+    .demo-tab {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--muted); font-size: 0.78rem; font-weight: 700;
+      padding: 7px 12px; border-radius: 10px; cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .demo-tab:hover { border-color: var(--border-hi); color: var(--text); }
+    .demo-tab.active {
+      background: var(--cyan-soft);
+      border-color: var(--cyan);
+      color: #e0f2fe;
+    }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .sec-head { max-width: 700px; margin-bottom: 34px; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+    }
+    h2 {
+      font-size: clamp(1.65rem, 2.9vw, 2.35rem);
+      font-weight: 800; letter-spacing: -0.025em; line-height: 1.16; margin-bottom: 10px;
+    }
+    .sec-sub { color: var(--muted); font-size: 1rem; }
+
+    /* Bento Grid */
+    .bento {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    .card {
+      display: flex; flex-direction: column;
+      background: linear-gradient(180deg, rgba(18, 28, 52, 0.86), rgba(12, 19, 36, 0.94));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: transform 0.22s ease, border-color 0.25s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--border-hi); }
+    .card-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      display: grid; place-items: center; font-size: 1.25rem;
+      background: var(--cyan-soft); border: 1px solid rgba(56, 189, 248, 0.28);
+      margin-bottom: 16px;
+    }
+    .card-icon.green {
+      background: var(--emerald-soft); border-color: rgba(52, 211, 153, 0.28);
+    }
+    .card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .span-2 { grid-column: span 2; }
+
+    /* Interactive Browser Sandbox */
+    .sandbox {
+      display: grid; grid-template-columns: 1.1fr 300px; gap: 36px; align-items: center;
+      background: linear-gradient(135deg, rgba(15, 37, 68, 0.50), rgba(12, 19, 36, 0.95));
+      border: 1px solid var(--border-hi);
+      border-radius: 26px; padding: 36px;
+    }
+    .sim-controls { display: flex; flex-direction: column; gap: 16px; }
+    .sim-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sim-chip {
+      padding: 9px 14px; border-radius: 10px; font-size: 0.84rem; font-weight: 700;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
+      color: var(--muted); cursor: pointer; transition: all 0.18s ease;
+    }
+    .sim-chip.active { background: var(--cyan); color: #06101f; border-color: var(--cyan); }
+    .sim-log {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
+      color: var(--emerald); background: rgba(6, 9, 19, 0.78);
+      border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px;
+    }
+    .sim-phone {
+      position: relative; width: 252px; height: 452px; margin: 0 auto;
+      border-radius: 34px; padding: 18px;
+      background: radial-gradient(circle at 50% 25%, #162747, #090e1c);
+      border: 3px solid #334155; overflow: hidden; user-select: none;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      transition: background 0.28s ease;
+    }
+    .sim-phone.asleep { background: #000000; }
+    .sim-phone.asleep .sim-ui { opacity: 0.04; }
+    .sim-edge {
+      position: absolute; top: 30%; height: 40%; width: 15px; border-radius: 10px;
+      cursor: pointer; transition: transform 0.15s ease;
+    }
+    .sim-edge:hover { transform: scaleX(1.25); }
+    .sim-edge.left { left: 6px; background: rgba(56, 189, 248, 0.8); box-shadow: 0 0 18px rgba(56, 189, 248, 0.55); }
+    .sim-edge.right { right: 6px; background: rgba(52, 211, 153, 0.8); box-shadow: 0 0 18px rgba(52, 211, 153, 0.55); }
+    .sim-float {
+      position: absolute; width: 42px; height: 42px; border-radius: 50%;
+      display: grid; place-items: center; font-weight: 800; font-size: 0.9rem;
+      cursor: pointer; background: rgba(15, 23, 42, 0.9);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+      transition: transform 0.15s ease;
+    }
+    .sim-float:active { transform: scale(0.88); }
+    .sim-float.pwr { left: 14px; top: 44%; border: 2px solid var(--cyan); color: var(--cyan); }
+    .sim-float.vol { right: 14px; top: 44%; border: 2px solid var(--emerald); color: var(--emerald); }
+    .sim-vol-bar {
+      position: absolute; right: 20px; top: 26%; width: 34px; padding: 10px 0;
+      border-radius: 14px; background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      display: none; flex-direction: column; align-items: center; gap: 6px;
+      font-size: 0.72rem; font-weight: 700; color: var(--emerald); z-index: 4;
+    }
+    .sim-vol-bar.show { display: flex; }
+    .sim-vol-track { width: 6px; height: 90px; border-radius: 99px; background: #1e293b; overflow: hidden; display: flex; align-items: flex-end; }
+    .sim-vol-fill { width: 100%; height: 68%; background: var(--emerald); }
+
+    /* Tables */
+    .tables-stack { display: grid; gap: 24px; }
+    .table-card {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .table-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      font-weight: 700; font-size: 0.95rem; color: var(--text);
+    }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.92rem; }
+    th, td { padding: 14px 20px; text-align: left; border-bottom: 1px solid var(--border); }
+    th {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--muted); background: rgba(255, 255, 255, 0.015);
+    }
+    tr:last-child td { border-bottom: none; }
+    .ok { color: var(--emerald); font-weight: 700; }
+    .warn { color: var(--amber); font-weight: 600; }
+
+    /* Steps & FAQ */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+    .step-num {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 700;
+      color: var(--cyan); margin-bottom: 10px; letter-spacing: 0.05em;
+    }
+
+    .faq-list { display: grid; gap: 12px; }
+    details.faq-item {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px 22px; transition: border-color 0.2s ease;
+    }
+    details.faq-item[open] { border-color: var(--border-hi); }
+    summary {
+      font-weight: 700; font-size: 1rem; cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font-size: 1.25rem; color: var(--cyan); flex-shrink: 0; }
+    details[open] summary::after { content: "−"; }
+    details.faq-item p { margin-top: 12px; color: var(--muted); font-size: 0.93rem; }
+
+    /* CTA Banner */
+    .cta-box {
+      text-align: center; padding: 54px 28px; border-radius: 26px;
+      background: linear-gradient(135deg, rgba(15, 37, 68, 0.8), rgba(11, 45, 37, 0.6));
+      border: 1px solid var(--border-hi);
+    }
+    .cta-box h2 { margin-bottom: 12px; }
+    .cta-box p { color: var(--muted); max-width: 560px; margin: 0 auto 26px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 36px; color: var(--dim); font-size: 0.88rem;
+    }
+    .foot-row {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .foot-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font-weight: 600; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .foot-links a { color: var(--muted); transition: color 0.18s ease; }
+    .foot-links a:hover { color: var(--text); }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 960px) {
+      .container { padding: 0 18px; }
+      .hero { grid-template-columns: 1fr; text-align: center; padding: 30px 0 46px; gap: 32px; }
+      .hero-desc { margin-left: auto; margin-right: auto; font-size: 0.98rem; }
+      .hero-cta, .trust-strip { justify-content: center; }
+      .bento, .steps-grid { grid-template-columns: 1fr; }
+      .span-2 { grid-column: auto; }
+      .sandbox { grid-template-columns: 1fr; padding: 24px 18px; }
+      .nav-links { display: none; }
+      section { padding: 48px 0; }
+      .foot-row { justify-content: center; text-align: center; }
+    }
+    @media (max-width: 480px) {
+      .hero-cta .btn { width: 100%; }
+      .badge { font-size: 0.75rem; justify-content: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora"></div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Ketuk2x Home">
+        <span class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="22" fill="none" stroke="#38BDF8" stroke-width="4" opacity="0.45"/>
+            <circle cx="32" cy="32" r="13" fill="none" stroke="#38BDF8" stroke-width="4"/>
+            <circle cx="32" cy="32" r="5.5" fill="#34D399"/>
+          </svg>
+        </span>
+        <span>Ketuk2x</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#fitur" data-i18n="nav_features">Fitur</a>
+        <a href="#simulasi" data-i18n="nav_try">Simulasi</a>
+        <a href="#izin" data-i18n="nav_modes">Mode Izin</a>
+        <a href="#perangkat" data-i18n="nav_devices">Perangkat</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Ganti Bahasa">EN</button>
+        <a class="btn btn-primary btn-sm" href="https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk" data-i18n="nav_download">Download 36 KB</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="container hero">
+      <div>
+        <div class="badge">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_badge">v0.0.4 • Cuma 36,4 KB • 100% Bebas Iklan &amp; Open Source</span>
+        </div>
+        <h1 data-i18n="hero_title">Nyalakan &amp; Matikan Layar Cukup <span class="grad">Ketuk 2x.</span></h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          Dibuat khusus untuk HP Android yang tidak punya fitur ketuk layar bawaan, cuma bisa mematikan tapi gagal menyalakan, atau tombol power-nya mulai keras. Ringan, tanpa root, dan aman dibuka bersamaan dengan aplikasi mobile banking.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
+          <a class="btn btn-ghost" href="#simulasi" data-i18n="hero_cta_try">Coba Simulasi</a>
+          <a class="btn btn-ghost" href="https://github.com/examinis-heaven/shortdroid" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-pill"><span class="chk">✓</span> Android 7.0 – 15</div>
+          <div class="trust-pill"><span class="chk">✓</span> <span data-i18n="trust_bank">Aman BCA / Livin' / BRImo</span></div>
+          <div class="trust-pill"><span class="chk">✓</span> <span data-i18n="trust_noroot">Tanpa Root</span></div>
+          <div class="trust-pill"><span class="chk">✓</span> Auto-Update GitHub</div>
+        </div>
+      </div>
+
+      <div class="demo-stage">
+        <div class="phone-wrap">
+          <div class="phone-screen">
+            <video id="demoVideo" autoplay muted loop playsinline preload="metadata" poster="/poster.avif">
+              <source src="/videos/ui-tour.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <div class="rec-badge"><i></i> <span id="demoCaption">TECNO LG7n • 01 · Tur UI &amp; Mode Izin</span></div>
+        <div class="demo-tabs" role="tablist" aria-label="Pilih Video Demo">
+          <button class="demo-tab active" type="button" data-src="/videos/ui-tour.mp4" data-cap="TECNO LG7n • 01 · Tur UI &amp; Mode Izin" data-i18n="tab_1">1. Tur UI &amp; Peta</button>
+          <button class="demo-tab" type="button" data-src="/videos/floating-buttons.mp4" data-cap="TECNO LG7n • 02 · Tombol Melayang" data-i18n="tab_2">2. Tombol Melayang</button>
+          <button class="demo-tab" type="button" data-src="/videos/edge-blackscreen.mp4" data-cap="TECNO LG7n • 03 · Layar Hitam &amp; Volume" data-i18n="tab_3">3. Layar Hitam &amp; Volume</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM / SOLUTION BENTO -->
+    <section id="fitur" class="container reveal">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="feat_eyebrow">Kenapa Ketuk2x Berbeda</div>
+        <h2 data-i18n="feat_title">Solusi nyata untuk kendala ketuk layar di Android.</h2>
+        <p class="sec-sub" data-i18n="feat_sub">Aplikasi lain sering berukuran puluhan MB, penuh iklan, tidak bisa menyalakan layar yang sudah mati, atau memblokir aplikasi bank. Ketuk2x membereskan semuanya dalam 36,4 KB.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card span-2">
+          <div class="card-icon">⚡</div>
+          <h3 data-i18n="f1_title">Nyalakan Layar Saat Mati Total (Sensor Ketuk 200Hz)</h3>
+          <p data-i18n="f1_desc">Saat layar mati, HP tanpa fitur bawaan memutus daya layar sentuh. Ketuk2x membaca akselerometer di 200Hz untuk mendeteksi ketukan cepat 2x pada kaca HP dan membangunkan layar lewat API resmi Android (turnScreenOn), lengkap dengan Proteksi Saku (Proximity) agar tidak menyala di kantong.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon green">🏦</div>
+          <h3 data-i18n="f2_title">Aman Bersama Aplikasi Bank</h3>
+          <p data-i18n="f2_desc">Mode Mengambang bekerja 100% tanpa AccessibilityService, sehingga myBCA, Livin', BRImo, dan SeaBank tetap lancar tanpa peringatan.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🖤</div>
+          <h3 data-i18n="f3_title">Mode Layar Hitam (AMOLED)</h3>
+          <p data-i18n="f3_desc">Alternatif dengan sentuhan kapasitif asli: layar dibuat hitam pekat (#000000) di kecerahan minimum, ketuk 2x di mana saja langsung menyala.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon green">🎚️</div>
+          <h3 data-i18n="f4_title">2 Gaya Tombol + Sakelar Volume</h3>
+          <p data-i18n="f4_desc">Pilih Area Tepi (Kiri/Kanan) ketuk 2x atau Tombol Khusus melayang yang bisa digeser ke mana saja — lengkap untuk Matikan Layar &amp; Panel Volume.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🪶</div>
+          <h3 data-i18n="f5_title">Cuma 36,4 KB + Auto-Update</h3>
+          <p data-i18n="f5_desc">100% Java murni + Android Framework tanpa AndroidX atau SDK iklan. Mendukung bahasa Indonesia &amp; Inggris otomatis serta update langsung dari GitHub Releases.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SANDBOX -->
+    <section id="simulasi" class="container reveal">
+      <div class="sandbox">
+        <div class="sim-controls">
+          <div class="eyebrow" data-i18n="sim_eyebrow">Simulasi Langsung di Browser</div>
+          <h2 data-i18n="sim_title">Rasakan cara kerja Ketuk2x sebelum install.</h2>
+          <p class="sec-sub" data-i18n="sim_desc">Pilih gaya tombol di bawah lalu ketuk cepat 2x pada garis warna di simulasi HP sebelah kanan (atau ketuk 1x pada mode Tombol Melayang).</p>
+
+          <div>
+            <div style="font-size:0.82rem;color:#cbd5e1;font-weight:700;margin-bottom:8px" data-i18n="sim_style_lbl">Gaya Tombol:</div>
+            <div class="sim-row">
+              <button class="sim-chip active" id="simEdgeBtn" type="button" data-i18n="sim_edge">Area Tepi (Ketuk 2x)</button>
+              <button class="sim-chip" id="simFloatBtn" type="button" data-i18n="sim_float">Tombol Khusus (Ketuk 1x)</button>
+            </div>
+          </div>
+
+          <div class="sim-log" id="simLog">&gt; Siap. Ketuk 2x tepi biru (Matikan) atau hijau (Volume).</div>
+        </div>
+
+        <div>
+          <div class="sim-phone" id="simPhone">
+            <div class="sim-ui" style="font-size:0.78rem;color:#94a3b8;display:flex;justify-content:space-between">
+              <span>12:18</span><span>5G • 98%</span>
+            </div>
+
+            <div class="sim-ui" style="text-align:center;margin:auto 0">
+              <div style="width:68px;height:68px;border-radius:50%;border:2px solid #38bdf8;display:grid;place-items:center;margin:0 auto 12px;background:rgba(56,189,248,0.12)">
+                <div style="width:22px;height:22px;border-radius:50%;background:#34d399"></div>
+              </div>
+              <div style="font-weight:800;font-size:1.15rem">Ketuk2x</div>
+              <div id="simPhoneSub" style="font-size:0.76rem;color:#7dd3fc;margin-top:4px">Ketuk 2x tepi Biru / Hijau</div>
+            </div>
+
+            <div class="sim-ui" style="font-size:0.72rem;color:#64748b;text-align:center" data-i18n="sim_hint">
+              Saat layar mati, ketuk 2x layar untuk menyala
+            </div>
+
+            <div class="sim-edge left" id="simLeftEdge" title="Ketuk 2x Matikan Layar"></div>
+            <div class="sim-edge right" id="simRightEdge" title="Ketuk 2x Volume"></div>
+            <div class="sim-float pwr" id="simFloatPwr" style="display:none" title="Matikan Layar">⏻</div>
+            <div class="sim-float vol" id="simFloatVol" style="display:none" title="Panel Volume">🔊</div>
+
+            <div class="sim-vol-bar" id="simVolBar">
+              <span>68%</span>
+              <div class="sim-vol-track"><div class="sim-vol-fill"></div></div>
+              <span>♪</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERMISSION MODES + COMPARISON -->
+    <section id="izin" class="container reveal">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="perm_eyebrow">2 Mode Izin Fleksibel</div>
+        <h2 data-i18n="perm_title">Pilih prioritas Anda: Ramah Bank atau Sidik Jari Penuh.</h2>
+        <p class="sec-sub" data-i18n="perm_sub">Anda bisa berpindah mode kapan saja langsung dari halaman utama aplikasi sesuai kebiasaan penggunaan.</p>
+      </div>
+
+      <div class="tables-stack">
+        <div class="table-card">
+          <div class="table-head" data-i18n="tbl_perm_title">Perbandingan Mode Izin di Ketuk2x</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="th_aspect">Aspek</th>
+                  <th data-i18n="th_float">Mode Mengambang (Default)</th>
+                  <th data-i18n="th_acc">Mode Aksesibilitas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="r1_k">Aplikasi Mobile Banking</td>
+                  <td class="ok" data-i18n="r1_a">✓ 100% Aman (Tanpa Aksesibilitas)</td>
+                  <td class="warn" data-i18n="r1_b">! Sebagian app bank minta dinonaktifkan</td>
+                </tr>
+                <tr>
+                  <td data-i18n="r2_k">Android 13–15 Restricted Settings</td>
+                  <td class="ok" data-i18n="r2_a">✓ Langsung aktif tanpa ribet</td>
+                  <td class="warn" data-i18n="r2_b">! Perlu izinkan "Setelan dibatasi"</td>
+                </tr>
+                <tr>
+                  <td data-i18n="r3_k">Sidik Jari / Face Unlock</td>
+                  <td class="warn" data-i18n="r3_a">Memakai Device Admin (PIN di beberapa HP)</td>
+                  <td class="ok" data-i18n="r3_b">✓ Langsung bisa setelah layar mati</td>
+                </tr>
+                <tr>
+                  <td data-i18n="r4_k">Matikan Layar di Lock Screen</td>
+                  <td class="ok" data-i18n="r4_a">✓ Ketuk 2x Sensor 200Hz</td>
+                  <td class="ok" data-i18n="r4_b">✓ Strip / Tombol tetap tampil</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-head" data-i18n="tbl_cmp_title">Ketuk2x vs Aplikasi Sejenis</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="cmp_h1">Aspek</th>
+                  <th>Ketuk2x v0.0.4</th>
+                  <th data-i18n="cmp_h3">Aplikasi Play Store Umum</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="cmp_size">Ukuran File APK</td>
+                  <td class="ok">36,4 KB</td>
+                  <td>15 MB – 45 MB</td>
+                </tr>
+                <tr>
+                  <td data-i18n="cmp_ads">Iklan &amp; Pelacak</td>
+                  <td class="ok" data-i18n="cmp_noads">0 (Tanpa Izin Analitik)</td>
+                  <td>Ada SDK Iklan</td>
+                </tr>
+                <tr>
+                  <td data-i18n="cmp_wake">Nyalakan Layar Saat Mati</td>
+                  <td class="ok" data-i18n="cmp_both">✓ Sensor 200Hz + Layar Hitam</td>
+                  <td data-i18n="cmp_part">Umumnya hanya matikan layar</td>
+                </tr>
+                <tr>
+                  <td data-i18n="cmp_bank">Kompatibilitas Aplikasi Bank</td>
+                  <td class="ok" data-i18n="cmp_bankok">✓ Mode Mengambang khusus</td>
+                  <td class="warn">Wajib Aksesibilitas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY + INSTALL STEPS -->
+    <section id="perangkat" class="container reveal">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="dev_eyebrow">Teruji di Perangkat Nyata</div>
+        <h2 data-i18n="dev_title">Ringan dan responsif dari Android 7 hingga Android 15.</h2>
+      </div>
+
+      <div class="table-card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="dev_col1">Perangkat</th>
+                <th data-i18n="dev_col2">Sistem</th>
+                <th data-i18n="dev_col3">Matikan Layar</th>
+                <th data-i18n="dev_col4">Nyalakan (Sensor Ketuk)</th>
+                <th data-i18n="dev_col5">Sakelar Volume</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Infinix X6528B</strong></td><td>Android 13</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td></tr>
+              <tr><td><strong>TECNO LG7n</strong></td><td>Android 12 (HiOS)</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td></tr>
+              <tr><td><strong>Realme RMX2101</strong></td><td>Android 11 (Realme UI)</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td></tr>
+              <tr><td><strong>Samsung SM-G610F (J7 Prime)</strong></td><td>Android 9 (One UI)</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td><td class="ok">✓ Lancar</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <article class="card">
+          <div class="step-num">STEP 01</div>
+          <h3 data-i18n="s1_t">Download &amp; Install APK</h3>
+          <p data-i18n="s1_d">Unduh Ketuk2x-v0.0.4.apk (36,4 KB) dan pasang langsung di HP Android tanpa perlu akses root.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">STEP 02</div>
+          <h3 data-i18n="s2_t">Aktifkan Mode Izin</h3>
+          <p data-i18n="s2_d">Izinkan Tampil di Atas Aplikasi + Admin Perangkat (untuk ramah bank), atau aktifkan Aksesibilitas.</p>
+        </article>
+        <article class="card">
+          <div class="step-num">STEP 03</div>
+          <h3 data-i18n="s3_t">Siap Ketuk 2x</h3>
+          <p data-i18n="s3_d">Pilih Area Tepi atau Tombol Khusus, atur sensitivitas Sensor Ketuk, dan awetkan tombol fisik HP Anda.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container reveal">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 data-i18n="faq_title">Pertanyaan yang sering ditanyakan.</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">Kenapa HP tanpa fitur bawaan biasanya tidak bisa ketuk 2x untuk menyalakan layar?</summary>
+          <p data-i18n="a1">Saat layar mati total tanpa dukungan firmware atau kernel bawaan pabrik, sistem Android memutus daya ke panel sentuh (touchscreen). Ketuk2x mengatasi hal ini dengan dua solusi: Sensor Ketuk 200Hz berbasis akselerometer yang mendeteksi ketukan fisik pada kaca HP lalu membangunkan layar lewat API turnScreenOn resmi, serta Mode Layar Hitam AMOLED yang menjaga panel sentuh tetap aktif.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">Apakah Ketuk2x aman dipakai bersamaan dengan aplikasi mobile banking (BCA, Livin', BRImo, SeaBank)?</summary>
+          <p data-i18n="a2">Ya. Pada Mode Mengambang (default), Ketuk2x bekerja 100% tanpa AccessibilityService sehingga aplikasi mobile banking tidak mendeteksi layanan aksesibilitas aktif dan tidak meminta Anda mematikan aplikasi saat bertransaksi.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Apakah Sensor Ketuk 200Hz membuat baterai cepat habis atau menyala sendiri di saku?</summary>
+          <p data-i18n="a3">Tidak. Sensor akselerometer otomatis berhenti total saat layar menyala dan telah dibuka kuncinya. Saat layar mati, sensor proximity menjalankan Proteksi Saku untuk mencegah layar menyala ketika HP berada di dalam saku atau tas.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q4">Apa perbedaan Mode Mengambang dan Mode Aksesibilitas di Ketuk2x?</summary>
+          <p data-i18n="a4">Mode Mengambang ramah aplikasi bank dan bebas blokir Setelan Dibatasi di Android 13–15, namun penguncian via Device Admin di beberapa HP meminta PIN atau pola saat dibuka. Mode Aksesibilitas menjaga buka kunci sidik jari tetap langsung bekerja dan menjaga tombol tetap tampil di layar kunci.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q5">Bagaimana cara uninstall Ketuk2x jika Mode Mengambang (Device Admin) aktif?</summary>
+          <p data-i18n="a5">Buka Pengaturan HP lalu ke Keamanan &amp; Admin Perangkat, nonaktifkan izin Admin Perangkat untuk Ketuk2x terlebih dahulu, lalu uninstall seperti aplikasi biasa.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="container reveal">
+      <div class="cta-box">
+        <h2 data-i18n="cta_t">Awetkan tombol power HP Anda mulai hari ini.</h2>
+        <p data-i18n="cta_d">Gratis selamanya, sumber terbuka di GitHub, bebas iklan, dan ukurannya cuma 36,4 KB.</p>
+        <div class="hero-cta" style="justify-content:center;margin-bottom:0">
+          <a class="btn btn-primary" href="https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
+          <a class="btn btn-ghost" href="https://github.com/examinis-heaven/shortdroid/releases/tag/v0.0.4" target="_blank" rel="noopener" data-i18n="cta_notes">Catatan Rilis v0.0.4</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <div class="foot-brand">
+        <span>Ketuk2x</span>
+        <span>•</span>
+        <span>© 2026 shortdroid</span>
+      </div>
+      <div class="foot-links">
+        <a href="https://github.com/examinis-heaven/shortdroid" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/examinis-heaven/shortdroid/releases/tag/v0.0.4" target="_blank" rel="noopener">Releases (v0.0.4)</a>
+        <a href="https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk">Download APK</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Video switcher
+    const demoVideo = document.getElementById('demoVideo');
+    const demoCap = document.getElementById('demoCaption');
+    document.querySelectorAll('.demo-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.demo-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        demoVideo.src = btn.dataset.src;
+        demoCap.textContent = btn.dataset.cap;
+        demoVideo.play().catch(() => {});
+      });
+    });
+
+    // 2. Scroll reveal
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // 3. Interactive Sandbox Simulator
+    let simFloat = false;
+    let simAsleep = false;
+    let lastEdgeTap = 0;
+    let lastWakeTap = 0;
+    const simPhone = document.getElementById('simPhone');
+    const simLeft = document.getElementById('simLeftEdge');
+    const simRight = document.getElementById('simRightEdge');
+    const simPwr = document.getElementById('simFloatPwr');
+    const simVol = document.getElementById('simFloatVol');
+    const simVolBar = document.getElementById('simVolBar');
+    const simLog = document.getElementById('simLog');
+    const simSub = document.getElementById('simPhoneSub');
+    let volTimer;
+
+    function showVol() {
+      simVolBar.classList.add('show');
+      clearTimeout(volTimer);
+      volTimer = setTimeout(() => simVolBar.classList.remove('show'), 2200);
+      simLog.textContent = '> Panel Volume ditampilkan tanpa menekan tombol fisik.';
+    }
+    function toggleSleep(off) {
+      simAsleep = off;
+      simPhone.classList.toggle('asleep', off);
+      simVolBar.classList.remove('show');
+      simLog.textContent = off
+        ? '> Layar dimatikan! Ketuk cepat 2x pada layar HP hitam untuk menyalakan.'
+        : '> Layar menyala kembali lewat Sensor Ketuk 200Hz!';
+    }
+    function setSimMode(isFloat) {
+      simFloat = isFloat;
+      document.getElementById('simEdgeBtn').classList.toggle('active', !isFloat);
+      document.getElementById('simFloatBtn').classList.toggle('active', isFloat);
+      simLeft.style.display = isFloat ? 'none' : 'block';
+      simRight.style.display = isFloat ? 'none' : 'block';
+      simPwr.style.display = isFloat ? 'grid' : 'none';
+      simVol.style.display = isFloat ? 'grid' : 'none';
+      simSub.textContent = isFloat ? 'Ketuk 1x tombol Biru / Hijau' : 'Ketuk 2x tepi Biru / Hijau';
+      if (simAsleep) toggleSleep(false);
+    }
+    document.getElementById('simEdgeBtn').onclick = () => setSimMode(false);
+    document.getElementById('simFloatBtn').onclick = () => setSimMode(true);
+
+    simLeft.onclick = e => {
+      e.stopPropagation();
+      const now = Date.now();
+      if (now - lastEdgeTap < 420) { lastEdgeTap = 0; toggleSleep(true); }
+      else { lastEdgeTap = now; simLog.textContent = '> Ketuk 1x tepi kiri... ketuk 1x lagi untuk mematikan!'; }
+    };
+    simRight.onclick = e => {
+      e.stopPropagation();
+      const now = Date.now();
+      if (now - lastEdgeTap < 420) { lastEdgeTap = 0; showVol(); }
+      else { lastEdgeTap = now; simLog.textContent = '> Ketuk 1x tepi kanan... ketuk 1x lagi untuk volume!'; }
+    };
+    simPwr.onclick = e => { e.stopPropagation(); toggleSleep(true); };
+    simVol.onclick = e => { e.stopPropagation(); showVol(); };
+    simPhone.onclick = () => {
+      if (!simAsleep) return;
+      const now = Date.now();
+      if (now - lastWakeTap < 420) { lastWakeTap = 0; toggleSleep(false); }
+      else { lastWakeTap = now; simLog.textContent = '> Ketuk 1x terdeteksi... ketuk 1x lagi untuk menyalakan!'; }
+    };
+
+    // 4. Bilingual switcher (ID / EN)
+    const EN = {
+      nav_features: 'Features', nav_try: 'Simulator', nav_modes: 'Permissions', nav_devices: 'Devices', nav_download: 'Download 36 KB',
+      hero_badge: 'v0.0.4 • Only 36.4 KB • 100% Ad-Free & Open Source',
+      hero_title: 'Wake &amp; Lock Your Screen With <span class="grad">Double-Tap.</span>',
+      hero_desc: 'Built for Android phones missing native Double-Tap to Wake, phones that only lock but fail to wake, or worn-out power buttons. Tiny, root-free, and safe with mobile banking apps.',
+      hero_cta_dl: 'Download Free APK (36.4 KB)', hero_cta_try: 'Try Simulator',
+      trust_bank: 'Banking-App Safe', trust_noroot: 'No Root Needed',
+      tab_1: '1. UI & Zone Map', tab_2: '2. Floating Buttons', tab_3: '3. Black Screen & Volume',
+      feat_eyebrow: 'Why Ketuk2x Stands Out',
+      feat_title: 'A real solution for Android double-tap limitations.',
+      feat_sub: 'Other apps weigh tens of megabytes, inject ads, fail to wake off-screens, or trigger banking app blocks. Ketuk2x solves it all in 36.4 KB.',
+      f1_title: 'Wake From Full Screen-Off (200Hz Tap Sensor)',
+      f1_desc: 'Without firmware support, Android turns off touch digitizers when sleeping. Ketuk2x monitors the 200Hz accelerometer to detect sharp glass double-taps and wakes via official turnScreenOn APIs, guarded by Proximity Pocket Protection.',
+      f2_title: 'Safe With Mobile Banking Apps',
+      f2_desc: 'Floating Mode runs 100% without AccessibilityService so banking apps work normally without nagging warnings.',
+      f3_title: 'Black Screen Mode (AMOLED)',
+      f3_desc: 'Uses pure #000000 black at minimum brightness so native capacitive double-taps anywhere on screen wake instantaneously.',
+      f4_title: '2 Trigger Styles + Volume Panel',
+      f4_desc: 'Choose invisible Left/Right Edge Areas (double-tap) or draggable Floating Buttons (single-tap) for both Lock and Volume.',
+      f5_title: 'Only 36.4 KB + GitHub Auto-Update',
+      f5_desc: '100% Pure Java + Android Framework with zero AndroidX or ad SDKs. Auto-detects ID/EN system language and updates from GitHub Releases.',
+      sim_eyebrow: 'Live Browser Simulator', sim_title: 'Test Ketuk2x gestures before installing.',
+      sim_desc: 'Pick a trigger style below, then double-click the colored edge strip (or single-click Floating Buttons) on the simulated phone.',
+      sim_style_lbl: 'Trigger Style:', sim_edge: 'Edge Area (Double-Tap)', sim_float: 'Floating Button (Single-Tap)',
+      sim_hint: 'When asleep, double-click the dark screen to wake',
+      perm_eyebrow: '2 Flexible Permission Modes', perm_title: 'Pick your priority: Bank-Safe or Full Biometrics.',
+      perm_sub: 'Switch modes anytime directly inside the app.',
+      tbl_perm_title: 'Permission Modes Comparison',
+      tbl_cmp_title: 'Ketuk2x vs Typical Utility Apps',
+      th_aspect: 'Aspect', th_float: 'Floating Mode (Default)', th_acc: 'Accessibility Mode',
+      r1_k: 'Mobile Banking Apps', r1_a: '✓ 100% Safe (Zero Accessibility)', r1_b: '! Some bank apps ask to pause it',
+      r2_k: 'Android 13–15 Restricted Settings', r2_a: '✓ Instant setup, no blocks', r2_b: '! Must allow Restricted Settings',
+      r3_k: 'Fingerprint / Face Unlock', r3_a: 'Uses Device Admin (PIN on some ROMs)', r3_b: '✓ Works immediately after lock',
+      r4_k: 'Lock Screen Double-Tap Off', r4_a: '✓ 200Hz Sensor double-tap', r4_b: '✓ Edge / buttons stay visible',
+      cmp_h1: 'Aspect', cmp_h3: 'Typical Play Store Apps',
+      cmp_size: 'APK File Size', cmp_ads: 'Ads & Trackers', cmp_noads: '0 (No Ad SDKs)',
+      cmp_wake: 'Wake From Screen-Off', cmp_both: '✓ 200Hz Sensor + Black Screen', cmp_part: 'Usually sleep-only',
+      cmp_bank: 'Banking Compatibility', cmp_bankok: '✓ Dedicated Floating Mode',
+      dev_eyebrow: 'Verified On Real Hardware', dev_title: 'Lightweight and responsive across Android 7 through Android 15.',
+      dev_col1: 'Device', dev_col2: 'OS', dev_col3: 'Screen Off', dev_col4: 'Wake (Tap Sensor)', dev_col5: 'Volume Panel',
+      s1_t: 'Download & Install APK', s1_d: 'Grab Ketuk2x-v0.0.4.apk (36.4 KB) and install directly without root.',
+      s2_t: 'Grant Preferred Permission', s2_d: 'Allow Display Over Apps + Device Admin (Bank-Safe), or enable Accessibility.',
+      s3_t: 'Ready to Double-Tap', s3_d: 'Pick Edge Area or Floating Buttons, tune sensitivity, and protect your hardware buttons.',
+      faq_title: 'Frequently Asked Questions',
+      q1: 'Why can’t phones without built-in double-tap normally wake by touching the screen?',
+      a1: 'Without kernel/firmware support, Android powers down the touch digitizer when the screen turns off. Ketuk2x solves this using a 200Hz accelerometer tap detector + official turnScreenOn APIs, or an AMOLED Black Screen mode.',
+      q2: 'Is Ketuk2x safe to use alongside mobile banking apps?',
+      a2: 'Yes. In Floating Mode (default), Ketuk2x uses zero AccessibilityService, so banking apps do not flag or block it.',
+      q3: 'Does the 200Hz Tap Sensor drain battery or wake in my pocket?',
+      a3: 'No. The accelerometer stops completely once unlocked, and Proximity Pocket Guard blocks accidental wakes inside pockets or bags.',
+      q4: 'What is the difference between Floating Mode and Accessibility Mode?',
+      a4: 'Floating Mode stays bank-safe and bypasses Android 13–15 Restricted Settings, while Accessibility Mode keeps fingerprint unlock active immediately after locking and keeps overlays visible on the Lock Screen.',
+      q5: 'How do I uninstall Ketuk2x if Device Admin is enabled?',
+      a5: 'Open Phone Settings > Security > Device Admin Apps, turn off Ketuk2x first, then uninstall normally.',
+      cta_t: 'Save your physical power button starting today.',
+      cta_d: 'Forever free, open-source on GitHub, zero ads, and only 36.4 KB.',
+      cta_notes: 'Release Notes v0.0.4'
+    };
+
+    const ID = {};
+    document.querySelectorAll('[data-i18n]').forEach(el => { ID[el.dataset.i18n] = el.innerHTML; });
+    let curLang = 'id';
+    const langBtn = document.getElementById('langToggle');
+    function applyLang(lang) {
+      curLang = lang;
+      document.documentElement.lang = lang;
+      langBtn.textContent = lang === 'id' ? 'EN' : 'ID';
+      const dict = lang === 'en' ? EN : ID;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        if (dict[el.dataset.i18n]) el.innerHTML = dict[el.dataset.i18n];
+      });
+    }
+    langBtn.onclick = () => applyLang(curLang === 'id' ? 'en' : 'id');
+  </script>
+</body>
+</html>

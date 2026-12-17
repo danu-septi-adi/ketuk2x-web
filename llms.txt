@@ -1,0 +1,37 @@
+# Ketuk2x (shortdroid)
+
+> Ultra-lightweight (~36.4 KB) open-source Android utility for Double-Tap to Wake, Double-Tap to Sleep, and Double-Tap Volume Panel — built in pure Java + Android Framework API with zero ads, zero tracking, and zero external libraries.
+
+- Official Website: https://ketuk2x.is-fast.my.id/
+- GitHub Repository: https://github.com/examinis-heaven/shortdroid
+- Latest Release (v0.0.4): https://github.com/examinis-heaven/shortdroid/releases/tag/v0.0.4
+- Direct APK Download: https://github.com/examinis-heaven/shortdroid/releases/download/v0.0.4/Ketuk2x-v0.0.4.apk
+- Compatibility: Android 7.0 (API 24) through Android 15 (API 35)
+- APK Size: 36.42 KB (37,290 bytes, R8-shrunk pure Java)
+
+## Problems Ketuk2x Solves
+
+1. **No built-in Double-Tap to Wake/Sleep**: Entry-level, older, or budget Android phones often lack native double-tap gestures, forcing heavy wear on physical power and volume buttons.
+2. **Double-tap only turns screen off, never back on**: Many launcher/utility apps can lock the screen, but fail to wake it because Android powers down the touch digitizer when the screen turns off.
+3. **Banking apps block Accessibility Services**: Popular mobile banking apps (such as BCA mobile / myBCA, Livin' by Mandiri, BRImo, SeaBank) often warn or block access when an AccessibilityService is active. Ketuk2x offers a **Floating Mode (Bank-App Safe)** that works with **zero AccessibilityService**.
+
+## Key Features (v0.0.4)
+
+- **Dual Permission Modes**:
+  - **Floating Mode (Bank-App Safe, Default)**: Uses `SYSTEM_ALERT_WINDOW` + `DeviceAdmin` (`force-lock`). Safe alongside banking apps and avoids Android 13–15 Restricted Settings. Supports double-tap-to-sleep on the Lock Screen via the 200Hz accelerometer sensor.
+  - **Accessibility Mode**: Uses `AccessibilityService` (`GLOBAL_ACTION_LOCK_SCREEN`). Preserves fingerprint/face unlock immediately after locking and keeps triggers active over the Lock Screen without Device Admin.
+- **Dual Trigger Styles (for Screen Off & Volume)**:
+  - **Edge Area**: Invisible strips along the left or right screen edge (double-tap).
+  - **Floating Buttons**: Draggable glassmorphic Power (blue) and Volume (green) buttons (single tap to trigger, drag anywhere to reposition).
+- **Dual Wake Modes (for Screen On)**:
+  - **Tap Sensor (200Hz Accelerometer)**: Keeps the screen completely off and detects quick double-taps on the glass/body, with 3 sensitivity levels (Low/Medium/High) and Proximity Pocket Guard. Stops automatically when the screen is awake.
+  - **Black Screen (AMOLED)**: Displays pure `#000000` at minimum brightness so native capacitive double-tap wakes the display instantly.
+- **Bilingual Auto-Detect & GitHub Auto-Updater**: Automatically switches between Indonesian (`id`/`in`) and English based on system locale, and checks GitHub Releases for in-app updates.
+
+## Real-Device Verification
+
+Tested on real hardware:
+- Infinix X6528B (Android 13)
+- TECNO LG7n (Android 12, HiOS)
+- Realme RMX2101 (Android 11, Realme UI)
+- Samsung SM-G610F / Galaxy J7 Prime (Android 9, One UI)

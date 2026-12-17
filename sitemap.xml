@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://ketuk2x.is-fast.my.id/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://ketuk2x.is-fast.my.id/og-image.avif</video:thumbnail_loc>
+      <video:title>Demo Ketuk2x v0.0.4 — Ketuk 2x Matikan &amp; Nyalakan Layar Android (36 KB)</video:title>
+      <video:description>Demonstrasi langsung aplikasi Ketuk2x di HP Android: Mode Mengambang ramah mobile banking, Tombol Khusus melayang, Area Tepi, Sakelar Volume, serta Sensor Ketuk 200Hz &amp; Layar Hitam AMOLED.</video:description>
+      <video:content_loc>https://ketuk2x.is-fast.my.id/videos/ui-tour.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>
