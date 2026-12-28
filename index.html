@@ -58,12 +58,12 @@
         "alternateName": "shortdroid Ketuk2x",
         "operatingSystem": "Android 7.0 - Android 15",
         "applicationCategory": "UtilitiesApplication",
-        "softwareVersion": "0.0.5",
+        "softwareVersion": "0.0.6",
         "fileSize": "36.4 KB",
         "inLanguage": ["id", "en"],
         "isAccessibleForFree": true,
-        "downloadUrl": "https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk",
-        "installUrl": "https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.5",
+        "downloadUrl": "https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk",
+        "installUrl": "https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.6",
         "url": "https://ketuk2x.is-fast.my.id/",
         "image": "https://ketuk2x.is-fast.my.id/og-image.jpg",
         "description": "Aplikasi Android ultra-ringan (36,4 KB) tanpa iklan untuk menyalakan layar, mematikan layar, dan memunculkan sakelar volume dengan ketuk cepat 2x. Mendukung Mode Mengambang ramah mobile banking tanpa AccessibilityService maupun Mode Aksesibilitas.",
@@ -73,7 +73,8 @@
           "Mode Mengambang bebas AccessibilityService agar aman dipakai bersama aplikasi mobile banking",
           "Mode Aksesibilitas untuk mendukung sidik jari dan kontrol penuh di layar kunci",
           "2 Gaya Tombol: Area Tepi ketuk 2x dan Tombol Khusus melayang yang bisa digeser",
-          "Tombol Menu Power dan Restart melayang serta tombol cepat di dalam aplikasi",
+          "Tombol opsional Shutdown dan Restart terpisah (melayang dan pintasan dalam aplikasi)",
+          "Tampilan in-app fullscreen (immersive) dengan area aman kamera/notch",
           "Ketuk 2x sakelar volume tanpa menekan tombol fisik",
           "Deteksi bahasa sistem otomatis (Indonesia dan Inggris) dan pembaruan otomatis GitHub Releases"
         ],
@@ -107,7 +108,7 @@
             "@type": "HowToStep",
             "position": 1,
             "name": "Unduh dan Install APK Ketuk2x",
-            "text": "Unduh file Ketuk2x-v0.0.5.apk berukuran 36,4 KB dari halaman rilis resmi lalu pasang di HP Android 7.0 hingga 15."
+            "text": "Unduh file Ketuk2x-v0.0.6.apk berukuran 36,4 KB dari halaman rilis resmi lalu pasang di HP Android 7.0 hingga 15."
           },
           {
             "@type": "HowToStep",
@@ -612,7 +613,7 @@
 
       <div class="nav-actions">
         <button id="langToggle" class="lang-btn" type="button" aria-label="Ganti Bahasa">EN</button>
-        <a class="btn btn-primary btn-sm" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk" data-i18n="nav_download">Download 36 KB</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk" data-i18n="nav_download">Download 36 KB</a>
       </div>
     </div>
   </header>
@@ -623,14 +624,14 @@
       <div>
         <div class="badge">
           <span class="pulse-dot"></span>
-          <span data-i18n="hero_badge">v0.0.5 • Cuma 36,4 KB • 100% Bebas Iklan &amp; Open Source</span>
+          <span data-i18n="hero_badge">v0.0.6 • Cuma 36,4 KB • Fullscreen &amp; Open Source</span>
         </div>
         <h1 data-i18n="hero_title">Nyalakan &amp; Matikan Layar Cukup <span class="grad">Ketuk 2x.</span></h1>
         <p class="hero-desc" data-i18n="hero_desc">
           Dibuat khusus untuk HP Android yang tidak punya fitur ketuk layar bawaan, cuma bisa mematikan tapi gagal menyalakan, atau tombol power-nya mulai keras. Ringan, tanpa root, dan aman dibuka bersamaan dengan aplikasi mobile banking.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
+          <a class="btn btn-primary" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
           <a class="btn btn-ghost" href="#simulasi" data-i18n="hero_cta_try">Coba Simulasi</a>
           <a class="btn btn-ghost" href="https://github.com/examinis-heaven/ketuk2x-app" target="_blank" rel="noopener">GitHub</a>
         </div>
@@ -688,8 +689,8 @@
 
         <article class="card">
           <div class="card-icon green">🎚️</div>
-          <h3 data-i18n="f4_title">2 Gaya Tombol + Volume &amp; Power</h3>
-          <p data-i18n="f4_desc">Pilih Area Tepi (Kiri/Kanan) ketuk 2x atau Tombol Khusus melayang yang bisa digeser ke mana saja — lengkap untuk Matikan Layar, Panel Volume, dan Menu Power &amp; Restart.</p>
+          <h3 data-i18n="f4_title">Volume, Shutdown &amp; Restart Opsional</h3>
+          <p data-i18n="f4_desc">Pilih Area Tepi atau Tombol Khusus melayang yang bisa digeser — lengkap dengan sakelar opsional terpisah untuk Shutdown (Merah) dan Restart (Oranye) yang bisa ditampilkan atau disembunyikan kapan saja.</p>
         </article>
 
         <article class="card">
@@ -807,7 +808,7 @@
               <thead>
                 <tr>
                   <th data-i18n="cmp_h1">Aspek</th>
-                  <th>Ketuk2x v0.0.5</th>
+                  <th>Ketuk2x v0.0.6</th>
                   <th data-i18n="cmp_h3">Aplikasi Play Store Umum</th>
                 </tr>
               </thead>
@@ -872,7 +873,7 @@
         <article class="card">
           <div class="step-num">STEP 01</div>
           <h3 data-i18n="s1_t">Download &amp; Install APK</h3>
-          <p data-i18n="s1_d">Unduh Ketuk2x-v0.0.5.apk (36,4 KB) dan pasang langsung di HP Android tanpa perlu akses root.</p>
+          <p data-i18n="s1_d">Unduh Ketuk2x-v0.0.6.apk (36,4 KB) dan pasang langsung di HP Android tanpa perlu akses root.</p>
         </article>
         <article class="card">
           <div class="step-num">STEP 02</div>
@@ -924,8 +925,8 @@
         <h2 data-i18n="cta_t">Awetkan tombol power HP Anda mulai hari ini.</h2>
         <p data-i18n="cta_d">Gratis selamanya, sumber terbuka di GitHub, bebas iklan, dan ukurannya cuma 36,4 KB.</p>
         <div class="hero-cta" style="justify-content:center;margin-bottom:0">
-          <a class="btn btn-primary" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
-          <a class="btn btn-ghost" href="https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.5" target="_blank" rel="noopener" data-i18n="cta_notes">Catatan Rilis v0.0.5</a>
+          <a class="btn btn-primary" href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk" data-i18n="hero_cta_dl">Download APK Gratis (36,4 KB)</a>
+          <a class="btn btn-ghost" href="https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.6" target="_blank" rel="noopener" data-i18n="cta_notes">Catatan Rilis v0.0.6</a>
         </div>
       </div>
     </section>
@@ -960,8 +961,8 @@
         <a href="#privasi-tentang">Kebijakan Privasi</a>
         <a href="mailto:danuseptiadi2291@gmail.com">Kontak</a>
         <a href="https://github.com/examinis-heaven/ketuk2x-app" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.5" target="_blank" rel="noopener">Releases (v0.0.5)</a>
-        <a href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk">Download APK</a>
+        <a href="https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.6" target="_blank" rel="noopener">Releases (v0.0.6)</a>
+        <a href="https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk">Download APK</a>
       </div>
     </div>
   </footer>
@@ -1050,7 +1051,7 @@
     // 4. Bilingual switcher (ID / EN)
     const EN = {
       nav_features: 'Features', nav_try: 'Simulator', nav_modes: 'Permissions', nav_devices: 'Devices', nav_download: 'Download 36 KB',
-      hero_badge: 'v0.0.5 • Only 36.4 KB • 100% Ad-Free & Open Source',
+      hero_badge: 'v0.0.6 • Only 36.4 KB • Fullscreen & Open Source',
       hero_title: 'Wake &amp; Lock Your Screen With <span class="grad">Double-Tap.</span>',
       hero_desc: 'Built for Android phones missing native Double-Tap to Wake, phones that only lock but fail to wake, or worn-out power buttons. Tiny, root-free, and safe with mobile banking apps.',
       hero_cta_dl: 'Download Free APK (36.4 KB)', hero_cta_try: 'Try Simulator',
@@ -1065,8 +1066,8 @@
       f2_desc: 'Floating Mode runs 100% without AccessibilityService so banking apps work normally without nagging warnings.',
       f3_title: 'Black Screen Mode (AMOLED)',
       f3_desc: 'Uses pure #000000 black at minimum brightness so native capacitive double-taps anywhere on screen wake instantaneously.',
-      f4_title: '2 Trigger Styles + Volume & Power Menu',
-      f4_desc: 'Choose invisible Left/Right Edge Areas (double-tap) or draggable Floating Buttons (single-tap) for Lock, Volume Panel, and Power/Restart Menu.',
+      f4_title: 'Optional Volume, Shutdown & Restart',
+      f4_desc: 'Choose Edge Areas or draggable Floating Buttons — with separate optional toggles to show or hide Shutdown (Red) and Restart (Amber) anytime.',
       f5_title: 'Only 36.4 KB + GitHub Auto-Update',
       f5_desc: '100% Pure Java + Android Framework with zero AndroidX or ad SDKs. Auto-detects ID/EN system language and updates from GitHub Releases.',
       sim_eyebrow: 'Live Browser Simulator', sim_title: 'Test Ketuk2x gestures before installing.',
@@ -1088,7 +1089,7 @@
       cmp_bank: 'Banking Compatibility', cmp_bankok: '✓ Dedicated Floating Mode',
       dev_eyebrow: 'Verified On Real Hardware', dev_title: 'Lightweight and responsive across Android 7 through Android 15.',
       dev_col1: 'Device', dev_col2: 'OS', dev_col3: 'Screen Off', dev_col4: 'Wake (Tap Sensor)', dev_col5: 'Volume Panel',
-      s1_t: 'Download & Install APK', s1_d: 'Grab Ketuk2x-v0.0.5.apk (36.4 KB) and install directly without root.',
+      s1_t: 'Download & Install APK', s1_d: 'Grab Ketuk2x-v0.0.6.apk (36.4 KB) and install directly without root.',
       s2_t: 'Grant Preferred Permission', s2_d: 'Allow Display Over Apps + Device Admin (Bank-Safe), or enable Accessibility.',
       s3_t: 'Ready to Double-Tap', s3_d: 'Pick Edge Area or Floating Buttons, tune sensitivity, and protect your hardware buttons.',
       faq_title: 'Frequently Asked Questions',
@@ -1104,7 +1105,7 @@
       a5: 'Open Phone Settings > Security > Device Admin Apps, turn off Ketuk2x first, then uninstall normally.',
       cta_t: 'Save your physical power button starting today.',
       cta_d: 'Forever free, open-source on GitHub, zero ads, and only 36.4 KB.',
-      cta_notes: 'Release Notes v0.0.5'
+      cta_notes: 'Release Notes v0.0.6'
     };
 
     const ID = {};

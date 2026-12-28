@@ -4,8 +4,8 @@
 
 - Official Website: https://ketuk2x.is-fast.my.id/
 - GitHub Repository: https://github.com/examinis-heaven/ketuk2x-app
-- Latest Release (v0.0.5): https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.5
-- Direct APK Download: https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.5/Ketuk2x-v0.0.5.apk
+- Latest Release (v0.0.6): https://github.com/examinis-heaven/ketuk2x-app/releases/tag/v0.0.6
+- Direct APK Download: https://github.com/examinis-heaven/ketuk2x-app/releases/download/v0.0.6/Ketuk2x-v0.0.6.apk
 - Compatibility: Android 7.0 (API 24) through Android 15 (API 35)
 - APK Size: 36.42 KB (37,290 bytes, R8-shrunk pure Java)
 
@@ -15,14 +15,15 @@
 2. **Double-tap only turns screen off, never back on**: Many launcher/utility apps can lock the screen, but fail to wake it because Android powers down the touch digitizer when the screen turns off.
 3. **Banking apps block Accessibility Services**: Popular mobile banking apps (such as BCA mobile / myBCA, Livin' by Mandiri, BRImo, SeaBank) often warn or block access when an AccessibilityService is active. Ketuk2x offers a **Floating Mode (Bank-App Safe)** that works with **zero AccessibilityService**.
 
-## Key Features (v0.0.5)
+## Key Features (v0.0.6)
 
 - **Dual Permission Modes**:
   - **Floating Mode (Bank-App Safe, Default)**: Uses `SYSTEM_ALERT_WINDOW` + `DeviceAdmin` (`force-lock`). Safe alongside banking apps and avoids Android 13–15 Restricted Settings. Supports double-tap-to-sleep on the Lock Screen via the 200Hz accelerometer sensor.
   - **Accessibility Mode**: Uses `AccessibilityService` (`GLOBAL_ACTION_LOCK_SCREEN`). Preserves fingerprint/face unlock immediately after locking and keeps triggers active over the Lock Screen without Device Admin.
 - **Dual Trigger Styles (for Screen Off & Volume)**:
   - **Edge Area**: Invisible strips along the left or right screen edge (double-tap).
-  - **Floating Buttons**: Draggable glassmorphic Power/Lock (blue), Volume (green), and Power & Restart Menu (amber) buttons (single tap to trigger, drag anywhere to reposition).
+  - **Floating Buttons**: Draggable glassmorphic Power/Lock (blue), Volume (green), and optional independent Shutdown (red) & Restart (amber) buttons (single tap to trigger, drag anywhere to reposition, show/hide independently).
+  - **Immersive Fullscreen In-App UI**: Edge-to-edge notch-safe fullscreen layout when opening app settings.
 - **Dual Wake Modes (for Screen On)**:
   - **Tap Sensor (200Hz Accelerometer)**: Keeps the screen completely off and detects quick double-taps on the glass/body, with 3 sensitivity levels (Low/Medium/High) and Proximity Pocket Guard. Stops automatically when the screen is awake.
   - **Black Screen (AMOLED)**: Displays pure `#000000` at minimum brightness so native capacitive double-tap wakes the display instantly.
