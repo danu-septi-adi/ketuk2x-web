@@ -166,6 +166,14 @@
               "@type": "Answer",
               "text": "Buka Pengaturan HP lalu ke Keamanan dan Admin Perangkat, nonaktifkan izin Admin Perangkat untuk Ketuk2x terlebih dahulu, lalu uninstall seperti aplikasi biasa."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah tombol Shutdown dan Restart wajib dipakai, dan bagaimana cara kerjanya?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tidak, keduanya sepenuhnya opsional dan terpisah — Anda bebas menampilkan atau menyembunyikan tombol Shutdown (Merah) dan Restart (Oranye) kapan saja dari dalam aplikasi. Saat diketuk, tombol membuka dialog daya resmi Android (GLOBAL_ACTION_POWER_DIALOG) sehingga aman tanpa root."
+            }
           }
         ]
       },
@@ -660,6 +668,33 @@
       </div>
     </section>
 
+    <!-- WHAT'S NEW IN v0.0.6 -->
+    <section id="baru" class="container reveal">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="new_eyebrow">Yang Baru di v0.0.6</div>
+        <h2 data-i18n="new_title">Kini hadir Fullscreen In-App &amp; tombol Shutdown / Restart opsional.</h2>
+        <p class="sec-sub" data-i18n="new_sub">Pengaturan aplikasi tampil lebih lega dan modern, ditambah 2 tombol daya terpisah yang bebas Anda aktifkan atau sembunyikan sesuai kebutuhan.</p>
+      </div>
+
+      <div class="steps-grid" style="margin-top:0">
+        <article class="card">
+          <div class="card-icon">🖥️</div>
+          <h3 data-i18n="n1_t">Tampilan Fullscreen In-App</h3>
+          <p data-i18n="n1_d">Saat membuka aplikasi dan halaman pengaturan, status bar &amp; tombol navigasi otomatis tersembunyi (immersive sticky) dengan area aman kamera/notch sehingga tampilan terasa bersih dan fokus.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" style="background:rgba(239,68,68,0.14);border-color:rgba(239,68,68,0.35)">⏻</div>
+          <h3 data-i18n="n2_t">Tombol Shutdown (Merah · Opsional)</h3>
+          <p data-i18n="n2_d">Aktifkan jika perlu tombol melayang Merah &amp; pintasan Shutdown di dalam aplikasi. Bisa disembunyikan kapan saja, dan saat diketuk membuka dialog Matikan Daya resmi Android (tanpa root).</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" style="background:rgba(245,158,11,0.14);border-color:rgba(245,158,11,0.35)">↻</div>
+          <h3 data-i18n="n3_t">Tombol Restart (Oranye · Opsional)</h3>
+          <p data-i18n="n3_d">Terpisah sepenuhnya dari tombol Shutdown. Tampilkan tombol Oranye melayang &amp; pintasan Restart hanya saat dibutuhkan untuk membuka menu Mulai Ulang bawaan sistem.</p>
+        </article>
+      </div>
+    </section>
+
     <!-- PROBLEM / SOLUTION BENTO -->
     <section id="fitur" class="container reveal">
       <div class="sec-head">
@@ -916,6 +951,10 @@
           <summary data-i18n="q5">Bagaimana cara uninstall Ketuk2x jika Mode Mengambang (Device Admin) aktif?</summary>
           <p data-i18n="a5">Buka Pengaturan HP lalu ke Keamanan &amp; Admin Perangkat, nonaktifkan izin Admin Perangkat untuk Ketuk2x terlebih dahulu, lalu uninstall seperti aplikasi biasa.</p>
         </details>
+        <details class="faq-item">
+          <summary data-i18n="q6">Apakah tombol Shutdown dan Restart wajib dipakai, dan bagaimana cara kerjanya?</summary>
+          <p data-i18n="a6">Tidak, keduanya sepenuhnya opsional dan terpisah — Anda bebas menampilkan atau menyembunyikan tombol Shutdown (Merah) dan Restart (Oranye) kapan saja dari dalam aplikasi. Saat diketuk, tombol membuka dialog daya resmi Android (GLOBAL_ACTION_POWER_DIALOG) via Layanan Aksesibilitas sehingga aman tanpa root.</p>
+        </details>
       </div>
     </section>
 
@@ -936,7 +975,7 @@
     <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;font-size:14px;line-height:1.65;opacity:0.9">
       <div>
         <h3 style="margin:0 0 6px;font-size:15px">Tentang Developer</h3>
-        <p style="margin:0">Ketuk2x dikembangkan oleh <a href="https://danuseptiadi.my.id/" target="_blank" rel="noopener">Danu Septi Adi</a> (proyek open-source <a href="https://github.com/examinis-heaven/shortdroid" target="_blank" rel="noopener">shortdroid</a>) di Surabaya, Indonesia sebagai utilitas Android ultra-ringan.</p>
+        <p style="margin:0">Ketuk2x dikembangkan oleh <a href="https://danuseptiadi.my.id/" target="_blank" rel="noopener">Danu Septi Adi</a> (proyek open-source <a href="https://github.com/examinis-heaven/ketuk2x-app" target="_blank" rel="noopener">ketuk2x-app</a>) di Surabaya, Indonesia sebagai utilitas Android ultra-ringan.</p>
       </div>
       <div>
         <h3 style="margin:0 0 6px;font-size:15px">Kebijakan Privasi</h3>
@@ -944,7 +983,7 @@
       </div>
       <div>
         <h3 style="margin:0 0 6px;font-size:15px">Kontak &amp; Bantuan</h3>
-        <p style="margin:0">Laporan bug &amp; saran: <a href="https://github.com/examinis-heaven/shortdroid/issues" target="_blank" rel="noopener">GitHub Issues</a> atau email <a href="mailto:danuseptiadi2291@gmail.com">danuseptiadi2291@gmail.com</a>.</p>
+        <p style="margin:0">Laporan bug &amp; saran: <a href="https://github.com/examinis-heaven/ketuk2x-app/issues" target="_blank" rel="noopener">GitHub Issues</a> atau email <a href="mailto:danuseptiadi2291@gmail.com">danuseptiadi2291@gmail.com</a>.</p>
       </div>
     </div>
   </section>
@@ -1057,6 +1096,15 @@
       hero_cta_dl: 'Download Free APK (36.4 KB)', hero_cta_try: 'Try Simulator',
       trust_bank: 'Banking-App Safe', trust_noroot: 'No Root Needed',
       tab_1: '1. UI & Zone Map', tab_2: '2. Floating Buttons', tab_3: '3. Black Screen & Volume',
+      new_eyebrow: 'What’s New in v0.0.6',
+      new_title: 'Now with Fullscreen In-App UI & optional Shutdown / Restart buttons.',
+      new_sub: 'A cleaner edge-to-edge settings experience plus 2 independent power controls you can enable or hide anytime.',
+      n1_t: 'Fullscreen In-App UI',
+      n1_d: 'Status and navigation bars auto-hide (immersive sticky) inside the app settings with notch-safe padding for a clean, distraction-free view.',
+      n2_t: 'Shutdown Button (Red · Optional)',
+      n2_d: 'Enable only if you want the draggable Red floating button and in-app Shutdown shortcut. Opens the native Android Power Off menu safely without root.',
+      n3_t: 'Restart Button (Amber · Optional)',
+      n3_d: 'Completely separate from Shutdown. Show or hide the draggable Amber floating button and in-app Restart shortcut anytime.',
       feat_eyebrow: 'Why Ketuk2x Stands Out',
       feat_title: 'A real solution for Android double-tap limitations.',
       feat_sub: 'Other apps weigh tens of megabytes, inject ads, fail to wake off-screens, or trigger banking app blocks. Ketuk2x solves it all in 36.4 KB.',
@@ -1103,6 +1151,8 @@
       a4: 'Floating Mode stays bank-safe and bypasses Android 13–15 Restricted Settings, while Accessibility Mode keeps fingerprint unlock active immediately after locking and keeps overlays visible on the Lock Screen.',
       q5: 'How do I uninstall Ketuk2x if Device Admin is enabled?',
       a5: 'Open Phone Settings > Security > Device Admin Apps, turn off Ketuk2x first, then uninstall normally.',
+      q6: 'Are the Shutdown and Restart buttons mandatory, and how do they work?',
+      a6: 'No, both are completely optional and independent — show or hide Shutdown (Red) and Restart (Amber) anytime. Tapping opens the native Android power dialog (GLOBAL_ACTION_POWER_DIALOG) via Accessibility safely without root.',
       cta_t: 'Save your physical power button starting today.',
       cta_d: 'Forever free, open-source on GitHub, zero ads, and only 36.4 KB.',
       cta_notes: 'Release Notes v0.0.6'
